@@ -16,6 +16,14 @@
     "typescript"
   ],
   "author": "rheatkhs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rheatkhs/cronwise.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rheatkhs/cronwise/issues"
+  },
+  "homepage": "https://github.com/rheatkhs/cronwise#readme",
   "scripts": {
     "build": "tsup src/index.ts --format cjs,esm --dts --clean",
     "test": "vitest run",
