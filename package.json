@@ -1,0 +1,31 @@
+{
+  "name": "cronwise",
+  "version": "1.0.0",
+  "description": "A small TypeScript library to validate standard 5-field cron expressions and optionally convert supported patterns to natural English.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "cron",
+    "parser",
+    "validator",
+    "human-readable",
+    "typescript"
+  ],
+  "author": "rheatkhs",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "test": "vitest run",
+    "dev": "vitest watch",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "license": "MIT"
+}
